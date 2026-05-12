@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="720" viewBox="0 0 1800 720">
+  <rect width="1800" height="720" fill="none"/>
+  <g fill="#C7A343">
+    <rect x="135" y="160" width="36.8" height="230" rx="12"/>
+    <rect x="328.2" y="160" width="36.8" height="230" rx="12"/>
+    <polygon points="177,160 213,160 328,390 292,390"/>
+    <rect x="135" y="160" width="230" height="11.5"/>
+    <rect x="135" y="378.5" width="230" height="11.5"/>
+  </g>
+  <text x="435" y="260" font-family="Arial, Helvetica, sans-serif" font-size="124" font-weight="700" fill="#FFFFFF" letter-spacing="2">NORTHLINE</text>
+  <text x="440" y="355" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#FFFFFF" letter-spacing="7">FACILITY SERVICES</text>
+  <text x="440" y="425" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#C7A343">Built on Clean. Built on Trust.</text>
+</svg>

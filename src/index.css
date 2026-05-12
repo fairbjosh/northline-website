@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0A1B4D;
+  --gold: #C7A343;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FFFFFF;
+  color: #0A1B4D;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-gold text-navy font-semibold tracking-wide-2 px-7 py-4 rounded-sm hover:bg-gold-300 transition-all duration-200 shadow-gold uppercase text-sm;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-white text-white font-semibold tracking-wide-2 px-7 py-4 rounded-sm hover:bg-white hover:text-navy transition-all duration-200 uppercase text-sm;
+  }
+
+  .btn-outline-navy {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-navy text-navy font-semibold tracking-wide-2 px-7 py-4 rounded-sm hover:bg-navy hover:text-white transition-all duration-200 uppercase text-sm;
+  }
+
+  .section-pad {
+    @apply py-20 lg:py-28;
+  }
+
+  .eyebrow {
+    @apply text-gold font-semibold uppercase tracking-wider-2 text-xs mb-4;
+  }
+
+  .h-display {
+    @apply font-display font-bold uppercase tracking-tight leading-[0.95];
+  }
+}
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle grid pattern background */
+.bg-grid-navy {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Diagonal accent */
+.diagonal-accent::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 60%, rgba(199,163,67,0.08) 60%);
+  pointer-events: none;
+}
